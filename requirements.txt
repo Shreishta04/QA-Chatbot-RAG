@@ -1,0 +1,12 @@
+gradio
+python-dotenv
+langchain==0.1.16
+langchain-groq
+langchain-community
+transformers==4.41.2
+huggingface-hub==0.23.4
+sentence-transformers==2.5.1
+chromadb
+pypdf
+wget==3.2
+torch
